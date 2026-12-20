@@ -12,8 +12,20 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+~~~
+def result(a, b):
+    print(a % b)
 
+x = int(input())
+y = int(input())
+result(x, y)
+~~~
 ## Output
+~~~
+17
+5
+2
+~~~
 
 ## Result
+Thus, the Python program to define a function that accepts two values and prints their modulo using the % operator was written and executed successfully. The % operator returns the remainder of the division, so 17 % 5 gives 2.
